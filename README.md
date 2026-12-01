@@ -4,7 +4,7 @@ A Python tool that finds and ranks similar documents. The core data
 structures and algorithms are **implemented from scratch**, with no
 similarity or plagiarism libraries.
 
-![Results chart](screenshots/chart.png)
+![Results chart](chart.png)
 
 ## Features
 - Reads a folder of `.txt` files and ranks every pair by similarity
